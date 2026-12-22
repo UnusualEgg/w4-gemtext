@@ -3,16 +3,6 @@ const w4 = @import("wasm4.zig");
 const gemtext = @import("gemtext");
 const file = @embedFile("hello.gemtext");
 
-const smiley = [8]u8{
-    0b11000011,
-    0b10000001,
-    0b00100100,
-    0b00100100,
-    0b00000000,
-    0b00100100,
-    0b10011001,
-    0b11000011,
-};
 var buf: [2048]u8 = undefined;
 var fba = std.heap.FixedBufferAllocator.init(&buf);
 var global_err: ?anyerror = null;
