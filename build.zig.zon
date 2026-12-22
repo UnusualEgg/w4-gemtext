@@ -1,0 +1,13 @@
+.{
+    .name = .w4_gemtext,
+    .version = "0.0.1",
+    .dependencies = .{
+        .zig_gemtext = .{
+            .url = "git+https://github.com/UnusualEgg/zig-gemtext.git?ref=zig-0.17#6ce36ae0519635542b32ed215a13359fbe2db3cc",
+            .hash = "zig_gemtext-0.0.1-sw9UFIUyAgBUwunsdsNkgpc93wQ_lw-62flaQPutvAE3",
+        },
+    },
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .fingerprint = 0x6581a186de423ba6,
+}
