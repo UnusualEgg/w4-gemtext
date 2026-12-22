@@ -39,8 +39,14 @@ export fn update() void {
         switch (frag) {
             .empty => {},
             .heading => |heading| {
-                w4.text(@tagName(heading.level), 0 + x_off, y_level);
-                w4.text(heading.text, @as(i32, @intCast(2 * w4.FONT_SIZE)) + x_off, y_level);
+                const color: u16 = switch (heading.level) {
+                    .h1 => 2,
+                    .h2 => 3,
+                    .h3 => 4,
+                };
+                w4.DRAW_COLORS.* = color;
+                w4.text(heading.text, 0 + x_off, y_level);
+                w4.DRAW_COLORS.* = 2;
                 y += w4.FONT_SIZE;
             },
             .paragraph => |para| {
